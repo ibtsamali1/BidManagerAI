@@ -1,4 +1,4 @@
-# BidForge AI 🚀
+# BidManagerAI🚀
 
 **AI-Powered Bid & Proposal Response Engine**
 
